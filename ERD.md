@@ -40,7 +40,6 @@ erDiagram
         UUID id PK
         UUID user_id FK
         TEXT content
-        BOOLEAN read_flag
         TIMESTAMP created_at
         TIMESTAMP updated_at
     }
