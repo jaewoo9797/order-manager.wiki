@@ -20,7 +20,6 @@ erDiagram
         INTEGER quantity
         INTEGER safety_stock
         TIMESTAMP last_updated
-        TIMESTAMP updated_at
     }
     orders {
         UUID id PK
